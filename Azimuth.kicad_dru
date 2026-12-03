@@ -1,0 +1,17 @@
+(version 1)
+
+# GNSS RF feed (J5 -> L3/U7.11): 50 ohm microstrip on B.Cu over the solid In2 GND
+# (0.1 mm prepreg, er 4.5). Check the width against the fab's stackup before ordering.
+(rule "RF feed width"
+	(condition "A.NetName == 'Net-(J5-In)'")
+	(constraint track_width (min 0.17) (opt 0.19) (max 0.21)))
+
+# Keep outer GND pours >= 3x the dielectric height away so the line stays ~50 ohm.
+(rule "RF feed pour gap"
+	(condition "A.NetName == 'Net-(J5-In)' && B.Type == 'Zone'")
+	(constraint clearance (min 0.3)))
+
+# RF connector and GNSS module ground pads: solid to the pours, no thermal spokes.
+(rule "RF ground pads solid"
+	(condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.Parent.Reference == 'J5' || A.Parent.Reference == 'U7')")
+	(constraint zone_connection solid))
