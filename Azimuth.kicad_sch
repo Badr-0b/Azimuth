@@ -5,9 +5,9 @@
 	(uuid "44019fba-214b-45bf-9a15-3ce2688e2cf2")
 	(paper "A2")
 	(title_block
-		(title "COMPASS")
+		(title "Azimuth")
 		(date "2026-06-27")
-		(rev "A")
+		(rev "C")
 		(company "Badr Obtel")
 	)
 	(lib_symbols
@@ -10476,6 +10476,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 280.67) (xy 83.82 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3db4ddef-792f-4ec5-a4b5-4dc33a8cc704")
+	)
+	(wire
+		(pts
 			(xy 110.49 285.75) (xy 110.49 288.29)
 		)
 		(stroke
@@ -10966,6 +10976,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 285.75) (xy 83.82 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bb2bd90-77c7-4d3a-8514-28c8668e3604")
+	)
+	(wire
+		(pts
 			(xy 35.56 298.45) (xy 39.37 298.45)
 		)
 		(stroke
@@ -11263,6 +11283,16 @@
 			(type default)
 		)
 		(uuid "77736505-80d3-4728-8d8d-967cdd515cc1")
+	)
+	(wire
+		(pts
+			(xy 80.01 283.21) (xy 83.82 283.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "797df1ee-e6c7-456b-bfd0-b458305429f3")
 	)
 	(wire
 		(pts
@@ -12686,6 +12716,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 290.83) (xy 83.82 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbee17df-0b1c-492d-af2b-97c3d250b48f")
+	)
+	(wire
+		(pts
 			(xy 367.03 361.95) (xy 367.03 368.3)
 		)
 		(stroke
@@ -12886,6 +12926,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 278.13) (xy 83.82 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e980b349-2851-40ea-991c-b968debd6328")
+	)
+	(wire
+		(pts
 			(xy 506.73 212.09) (xy 506.73 227.33)
 		)
 		(stroke
@@ -13043,6 +13093,16 @@
 			(type default)
 		)
 		(uuid "f190175f-cfff-4d07-83e4-10fba505e7bc")
+	)
+	(wire
+		(pts
+			(xy 80.01 288.29) (xy 83.82 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f30a3e4d-76a0-4c2c-be72-3c7d6720c066")
 	)
 	(wire
 		(pts
@@ -14073,26 +14133,6 @@
 			"AFAkHgEAACgSjwAAABSJRwAAAIr+ATBAjM0OeQFzAAAAAElFTkSuQmCC"
 		)
 	)
-	(label "USB_MCU_D-"
-		(at 109.22 46.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "49ae0e76-101f-44bf-b58a-e9cbf3ae70fb")
-	)
-	(label "USB_MCU_D+"
-		(at 109.22 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8e0d56f6-f70f-42bb-90fd-5978607946d1")
-	)
 	(label "TMS"
 		(at 40.64 57.15 180)
 		(effects
@@ -14303,6 +14343,26 @@
 		)
 		(uuid "30b279c0-6e50-4292-8e32-a9845227cbfe")
 	)
+	(label "FSPIQ"
+		(at 83.82 283.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "31167534-febc-4859-9b01-8a94efcb2fb6")
+	)
+	(label "DAT2"
+		(at 83.82 290.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33914f28-c409-4e5c-bc10-bec13ae30f90")
+	)
 	(label "IO38"
 		(at 297.18 213.36 90)
 		(effects
@@ -14372,6 +14432,16 @@
 			(justify right bottom)
 		)
 		(uuid "445db8fc-c1a4-4453-aad2-0c9a4a9c77a8")
+	)
+	(label "USB_MCU_D-"
+		(at 109.22 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "49ae0e76-101f-44bf-b58a-e9cbf3ae70fb")
 	)
 	(label "FSPID"
 		(at 35.56 283.21 180)
@@ -14513,6 +14583,16 @@
 		)
 		(uuid "7bdf5a36-2751-4701-9f0d-b85a1b81433b")
 	)
+	(label "FSPICLK"
+		(at 83.82 278.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f70a25f-443a-49c1-9c6a-1f5f6ea9aebc")
+	)
 	(label "IO4"
 		(at 124.46 298.45 180)
 		(effects
@@ -14532,6 +14612,16 @@
 			(justify right bottom)
 		)
 		(uuid "8ac372a6-0b85-4e56-af90-617dfd367f58")
+	)
+	(label "USB_MCU_D+"
+		(at 109.22 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e0d56f6-f70f-42bb-90fd-5978607946d1")
 	)
 	(label "LiPO_positive"
 		(at 342.9 152.4 270)
@@ -14592,6 +14682,16 @@
 			(justify right bottom)
 		)
 		(uuid "a17c7d52-41d1-4ade-b829-5c81675098b8")
+	)
+	(label "DAT1"
+		(at 83.82 288.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3aa8d2f-c264-4bec-b69b-04d656d0e8f7")
 	)
 	(label "FSPIQ"
 		(at 35.56 288.29 180)
@@ -14673,6 +14773,16 @@
 		)
 		(uuid "b87f80d2-6ffa-4bd0-8d98-bc7e148a3c6b")
 	)
+	(label "FSPID"
+		(at 83.82 280.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc6cbd27-cd7c-4212-a10d-4da00a02e289")
+	)
 	(label "USB_D+"
 		(at 134.62 54.61 0)
 		(effects
@@ -14722,6 +14832,16 @@
 			(justify left bottom)
 		)
 		(uuid "cb6dd58a-0a78-4564-8529-3ea6401d640c")
+	)
+	(label "FSPICS0"
+		(at 83.82 285.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbd8fcf4-968a-4fdf-8ebb-db04532639dc")
 	)
 	(label "IO15"
 		(at 59.69 82.55 180)

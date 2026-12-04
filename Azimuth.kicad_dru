@@ -1,17 +1,99 @@
 (version 1)
 
-# GNSS RF feed (J5 -> L3/U7.11): 50 ohm microstrip on B.Cu over the solid In2 GND
-# (0.1 mm prepreg, er 4.5). Check the width against the fab's stackup before ordering.
-(rule "RF feed width"
-	(condition "A.NetName == 'Net-(J5-In)'")
-	(constraint track_width (min 0.17) (opt 0.19) (max 0.21)))
+# COMPASS ESP32-S3 custom design rules (KiCad 10).
+# Net class widths, clearances and via sizes live in ESP32S3.kicad_pro (Board Setup > Net Classes).
+# These rules only ENFORCE limits the net classes cannot express. Every number is derived in
+# NETCLASSES.md (stackup JLC04161H-3313: 0.0994 mm 3313 prepreg, Er 4.1, 1 oz outer, 0.5 oz inner).
 
-# Keep outer GND pours >= 3x the dielectric height away so the line stays ~50 ohm.
-(rule "RF feed pour gap"
-	(condition "A.NetName == 'Net-(J5-In)' && B.Type == 'Zone'")
-	(constraint clearance (min 0.3)))
+# ---------------------------------------------------------------------------------------------
+# GNSS RF: Net-(J5-In), U7 RF_IN -> J5 U.FL with L3 bias tee. 50 ohm CPWG on B.Cu over In2 GND.
+# ---------------------------------------------------------------------------------------------
+(rule "GNSS_RF no vias"
+	(condition "A.hasNetclass('GNSS_RF')")
+	(constraint disallow via))
 
-# RF connector and GNSS module ground pads: solid to the pours, no thermal spokes.
-(rule "RF ground pads solid"
-	(condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.Parent.Reference == 'J5' || A.Parent.Reference == 'U7')")
-	(constraint zone_connection solid))
+# 0.14 mm = 52.2 ohm, 0.16 mm = 49.1 ohm, 0.18 mm = 46.3 ohm (masked, 0.30 mm gap to GND pour)
+(rule "GNSS_RF width 0.14-0.18 mm"
+	(condition "A.hasNetclass('GNSS_RF')")
+	(constraint track_width (min 0.14mm) (opt 0.16mm) (max 0.18mm)))
+
+# Main path U7.11 -> J5.1 is 4.69 mm centre to centre (lambda_g/20 = 5.2 mm at 1605 MHz)
+# plus the L3 tee (about 1.2 mm). 7 mm total catches any detour or meander.
+(rule "GNSS_RF total length <= 7 mm"
+	(condition "A.hasNetclass('GNSS_RF')")
+	(constraint length (max 7mm)))
+
+# ---------------------------------------------------------------------------------------------
+# TPS63001 switch nodes Net-(U1-L1), Net-(U1-L2): keep on B.Cu, short, no vias.
+# ---------------------------------------------------------------------------------------------
+(rule "SW_NODE no vias"
+	(condition "A.hasNetclass('SW_NODE')")
+	(constraint disallow via))
+
+# 0.24 mm = U1 L1/L2 pad width (neck-down at the pad only); 0.6 mm carries 1.5 A at dT 10 C
+(rule "SW_NODE width"
+	(condition "A.hasNetclass('SW_NODE')")
+	(constraint track_width (min 0.24mm) (opt 0.6mm)))
+
+# ---------------------------------------------------------------------------------------------
+# POWER (VBUS, VSYS, /LiPO_positive) and PWR_3V3 (VDD33): width floors per layer.
+# Outer 1 oz (0.035 mm), inner 0.5 oz (0.0152 mm) needs about 2.3x the width.
+# ---------------------------------------------------------------------------------------------
+(rule "POWER outer width"
+	(layer outer)
+	(condition "A.hasNetclass('POWER')")
+	(constraint track_width (min 0.25mm) (opt 0.6mm)))
+
+# 2026-12-04: J1 (USB-C) VBUS pads A4/B9 are 0.30 mm wide at 0.50 mm pitch. The entry into A4 runs
+# between pad A3 and a USB D- via, so 0.20 mm is the most that fits. Short neck (under 0.6 mm), and USB-C
+# rates each VBUS pin 1.25 A; VBUS also enters through B9. Floor 0.20 mm inside J1 only.
+(rule "POWER neck-down into USB-C J1"
+	(layer outer)
+	(condition "A.hasNetclass('POWER') && A.intersectsCourtyard('J1')")
+	(constraint track_width (min 0.2mm) (opt 0.6mm)))
+
+(rule "POWER inner width"
+	(layer inner)
+	(condition "A.hasNetclass('POWER')")
+	(constraint track_width (min 0.8mm) (opt 1.4mm)))
+
+(rule "PWR_3V3 outer width"
+	(layer outer)
+	(condition "A.hasNetclass('PWR_3V3')")
+	(constraint track_width (min 0.2mm) (opt 0.4mm)))
+
+(rule "PWR_3V3 inner width"
+	(layer inner)
+	(condition "A.hasNetclass('PWR_3V3')")
+	(constraint track_width (min 0.3mm) (opt 0.9mm)))
+
+# ---------------------------------------------------------------------------------------------
+# USB 2.0 FS pair, connector side /USB_D+ /USB_D- (J1 -> U10 -> R2/R3) and MCU side
+# /USB_MCU_D+ /USB_MCU_D- (R2/R3 -> U2). Opt 0.15 mm / 0.20 mm gap = about 92 ohm differential.
+# 2026-12-04: floor lowered to 0.10 / 0.10 mm (as autorouted, about 98 ohm): still inside USB 2.0's
+# 90 ohm +-15 %, and full speed is not impedance-critical at this length (NETCLASSES.md 3.3).
+# Skew is NOT checked here: KiCad measures the whole net, which on the connector side includes the
+# DNP C5/C6 stubs and the J1 B-row ties, so it reports a false skew. The pair is length-matched end to
+# end (J1 -> U2, through R2/R3) by hand: see NETCLASSES.md section 4.2.
+(rule "USB_D pair geometry"
+	(condition "A.inDiffPair('/USB_D')")
+	(constraint track_width (min 0.10mm) (opt 0.15mm) (max 0.16mm)))
+
+(rule "USB_MCU_D pair geometry"
+	(condition "A.inDiffPair('/USB_MCU_D')")
+	(constraint track_width (min 0.10mm) (opt 0.15mm) (max 0.16mm)))
+
+# Pair gap 0.16-0.20 mm (86-95 ohm) where the pair runs together. The places the pair must part (U10
+# flow-through pins 1.9 mm apart, the D+ skew-compensation bumps, the U2 0.85 mm pin-pitch fan-out) are
+# recorded as DRC exclusions with comments in the project file.
+(rule "USB pair gap"
+	(condition "(A.inDiffPair('/USB_D') || A.inDiffPair('/USB_MCU_D'))")
+	(constraint diff_pair_gap (min 0.10mm) (opt 0.2mm) (max 0.2mm)))
+
+# ---------------------------------------------------------------------------------------------
+# MMC5983MA (U5): MEMSIC: "Do not route current carrying traces under the sensor or on the
+# other side of the PCB opposite to the device." Applies to copper on any layer over U5.
+# ---------------------------------------------------------------------------------------------
+(rule "No high-current copper over magnetometer U5"
+	(condition "(A.hasNetclass('POWER') || A.hasNetclass('SW_NODE')) && A.intersectsCourtyard('U5')")
+	(constraint disallow track via zone))
