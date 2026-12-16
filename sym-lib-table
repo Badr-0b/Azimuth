@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Azimuth") (type "KiCad") (uri "${KIPRJMOD}/lib/Azimuth.kicad_sym") (options "") (descr "Azimuth project symbols"))
+)

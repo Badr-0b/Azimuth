@@ -1,0 +1,20 @@
+Copyright (c) 2026 Badr Obtel. All rights reserved.
+
+The design files in this repository (schematic, PCB layout, libraries,
+fabrication outputs and documentation) are published so that people can
+read and learn from them. They are source-available, NOT open source.
+
+No license is granted to copy, modify, manufacture, sell or distribute this
+design or any part of it, or anything derived from it, without the
+copyright holder's prior written permission.
+
+Viewing the files on GitHub, and forking the repository on GitHub as
+GitHub's Terms of Service allow, does not grant any further rights.
+
+Third-party material keeps its own terms:
+- The 3D models in lib/3dmodels/ come from their manufacturers or from
+  component-model services, and their original terms apply (see
+  lib/3dmodels/README.md).
+- Parts of KiCad's standard libraries that the design uses are covered by
+  the KiCad libraries' own license.
+- Datasheets are linked, not included, and belong to their manufacturers.

@@ -11,7 +11,7 @@
 		(company "Badr Obtel")
 	)
 	(lib_symbols
-		(symbol "2-PIN-TERMINAL-SCREW:1546551-2"
+		(symbol "Azimuth:1546551-2"
 			(pin_names
 				(offset 0.254)
 			)
@@ -40,7 +40,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CONN2_1546551-2_TEC"
+			(property "Footprint" "Azimuth:CONN2_1546551-2_TEC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -267,7 +267,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BMI270:BMI270"
+		(symbol "Azimuth:BMI270"
 			(pin_names
 				(offset 0.254)
 			)
@@ -296,7 +296,7 @@
 					)
 				)
 			)
-			(property "Footprint" "BMI270_BOS"
+			(property "Footprint" "Azimuth:BMI270"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2381,7 +2381,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ESD_Protection:TPD6E05U06RVZR"
+		(symbol "Azimuth:TPD6E05U06RVZR"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2410,7 +2410,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RVZ0014A"
+			(property "Footprint" "Azimuth:TPD6E05U06RVZR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2781,7 +2781,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "FH12_10S_0_5SH_55_:FH12-10S-0.5SH55"
+		(symbol "Azimuth:FH12-10S-0.5SH55"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2810,7 +2810,7 @@
 					)
 				)
 			)
-			(property "Footprint" "FH12-10S-0.5SH55_HIR"
+			(property "Footprint" "Azimuth:FH12_10S_0_5SH_55_"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3109,7 +3109,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LQG15HS27NJ02D:LQG15HS27NJ02D"
+		(symbol "Azimuth:LQG15HS27NJ02D"
 			(body_styles demorgan)
 			(pin_names
 				(offset 0.254)
@@ -3139,7 +3139,7 @@
 					)
 				)
 			)
-			(property "Footprint" "IND_LQG15HNR10J02_MUR"
+			(property "Footprint" "Azimuth:LQG15HS27NJ02D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3500,7 +3500,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LTC2954ITS8_1_TRMPBF:LTC2954ITS8-1-TRMPBF"
+		(symbol "Azimuth:LTC2954ITS8-1-TRMPBF"
 			(pin_names
 				(offset 0.254)
 			)
@@ -3529,7 +3529,7 @@
 					)
 				)
 			)
-			(property "Footprint" "TSOT-23_TS8_LIT"
+			(property "Footprint" "Azimuth:LTC2954ITS8_1_TRMPBF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3792,7 +3792,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LTC4054ES5_4_2_TRMPBF:LTC4054ES5-4.2-TRMPBF"
+		(symbol "Azimuth:LTC4054ES5-4.2-TRMPBF"
 			(pin_names
 				(offset 0.254)
 			)
@@ -3821,7 +3821,7 @@
 					)
 				)
 			)
-			(property "Footprint" "S_5_ADI"
+			(property "Footprint" "Azimuth:LTC4054ES5_4_2_TRMPBF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4030,7 +4030,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MAX-M10S-00B:MAX-M10S-00B"
+		(symbol "Azimuth:MAX-M10S-00B"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4061,7 +4061,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "MAX-M10S-00B:XCVR_MAX-M10S-00B"
+			(property "Footprint" "Azimuth:MAX-M10S-00B"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4595,7 +4595,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MMC5983MA:MMC5983MA"
+		(symbol "Azimuth:MMC5983MA"
 			(pin_names
 				(offset 0.254)
 			)
@@ -4624,7 +4624,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MMC5983MA_MEM"
+			(property "Footprint" "Azimuth:MMC5983MA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5031,7 +5031,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PEC11R_4215F_S0024:PEC11R-4215F-S0024"
+		(symbol "Azimuth:PEC11R-4215F-S0024"
 			(pin_names
 				(offset 0.254)
 			)
@@ -5060,7 +5060,7 @@
 					)
 				)
 			)
-			(property "Footprint" "TO_215F-S0024"
+			(property "Footprint" "Azimuth:RotaryEncoder_Bourns_PEC11R-4xxxF-Sxxxx"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7801,7 +7801,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "[USB-C-PORT]_12401826E412A:12401826E412A"
+		(symbol "Azimuth:12401826E412A"
 			(pin_names
 				(offset 0.254)
 			)
@@ -7830,7 +7830,7 @@
 					)
 				)
 			)
-			(property "Footprint" "12401826_AMP"
+			(property "Footprint" "Azimuth:USB_C_Receptacle_Amphenol_12401826E412A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -19055,7 +19055,7 @@
 		)
 	)
 	(symbol
-		(lib_id "2-PIN-TERMINAL-SCREW:1546551-2")
+		(lib_id "Azimuth:1546551-2")
 		(at 389.89 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -19088,7 +19088,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:CONN2_1546551-2_TEC"
+		(property "Footprint" "Azimuth:CONN2_1546551-2_TEC"
 			(at 389.89 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19951,7 +19951,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LTC2954ITS8_1_TRMPBF:LTC2954ITS8-1-TRMPBF")
+		(lib_id "Azimuth:LTC2954ITS8-1-TRMPBF")
 		(at 383.54 365.76 0)
 		(unit 1)
 		(body_style 1)
@@ -19982,7 +19982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PMIC:LTC2954ITS8_1_TRMPBF"
+		(property "Footprint" "Azimuth:LTC2954ITS8_1_TRMPBF"
 			(at 383.54 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -20154,7 +20154,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MMC5983MA:MMC5983MA")
+		(lib_id "Azimuth:MMC5983MA")
 		(at 440.69 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -20185,7 +20185,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Magnetometer:MMC5983MA"
+		(property "Footprint" "Azimuth:MMC5983MA"
 			(at 440.69 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -21635,7 +21635,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FH12_10S_0_5SH_55_:FH12-10S-0.5SH55")
+		(lib_id "Azimuth:FH12-10S-0.5SH55")
 		(at 314.96 200.66 0)
 		(unit 1)
 		(body_style 1)
@@ -21666,7 +21666,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_FFC-FPC:FH12_10S_0_5SH_55_"
+		(property "Footprint" "Azimuth:FH12_10S_0_5SH_55_"
 			(at 314.96 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -21752,7 +21752,7 @@
 		)
 	)
 	(symbol
-		(lib_id "[USB-C-PORT]_12401826E412A:12401826E412A")
+		(lib_id "Azimuth:12401826E412A")
 		(at 60.96 161.29 0)
 		(unit 2)
 		(body_style 1)
@@ -21785,7 +21785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "USB_Connectors:USB_C_Receptacle_Amphenol_12401826E412A"
+		(property "Footprint" "Azimuth:USB_C_Receptacle_Amphenol_12401826E412A"
 			(at 60.96 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -23514,7 +23514,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESD_Protection:TPD6E05U06RVZR")
+		(lib_id "Azimuth:TPD6E05U06RVZR")
 		(at 59.69 290.83 0)
 		(unit 1)
 		(body_style 1)
@@ -23545,7 +23545,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ESD_Protection:TPD6E05U06RVZR"
+		(property "Footprint" "Azimuth:TPD6E05U06RVZR"
 			(at 59.69 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -25036,7 +25036,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LTC4054ES5_4_2_TRMPBF:LTC4054ES5-4.2-TRMPBF")
+		(lib_id "Azimuth:LTC4054ES5-4.2-TRMPBF")
 		(at 328.93 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -25067,7 +25067,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LiPO_Charging_IC:LTC4054ES5_4_2_TRMPBF"
+		(property "Footprint" "Azimuth:LTC4054ES5_4_2_TRMPBF"
 			(at 328.93 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -25634,7 +25634,7 @@
 		)
 	)
 	(symbol
-		(lib_id "[USB-C-PORT]_12401826E412A:12401826E412A")
+		(lib_id "Azimuth:12401826E412A")
 		(at 60.96 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -25665,7 +25665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USB_Connectors:USB_C_Receptacle_Amphenol_12401826E412A"
+		(property "Footprint" "Azimuth:USB_C_Receptacle_Amphenol_12401826E412A"
 			(at 60.96 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -26132,7 +26132,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PEC11R_4215F_S0024:PEC11R-4215F-S0024")
+		(lib_id "Azimuth:PEC11R-4215F-S0024")
 		(at 262.89 375.92 0)
 		(unit 1)
 		(body_style 1)
@@ -26163,7 +26163,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Encoders:RotaryEncoder_Bourns_PEC11R-4xxxF-Sxxxx"
+		(property "Footprint" "Azimuth:RotaryEncoder_Bourns_PEC11R-4xxxF-Sxxxx"
 			(at 262.89 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -27229,7 +27229,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LQG15HS27NJ02D:LQG15HS27NJ02D")
+		(lib_id "Azimuth:LQG15HS27NJ02D")
 		(at 520.7 38.1 270)
 		(unit 1)
 		(body_style 1)
@@ -27262,7 +27262,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:LQG15HS27NJ02D"
+		(property "Footprint" "Azimuth:LQG15HS27NJ02D"
 			(at 520.7 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -28100,7 +28100,7 @@
 		)
 	)
 	(symbol
-		(lib_id "BMI270:BMI270")
+		(lib_id "Azimuth:BMI270")
 		(at 463.55 224.79 0)
 		(unit 1)
 		(body_style 1)
@@ -28131,7 +28131,7 @@
 				)
 			)
 		)
-		(property "Footprint" "IMU:BMI270"
+		(property "Footprint" "Azimuth:BMI270"
 			(at 463.55 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -29339,7 +29339,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MAX-M10S-00B:MAX-M10S-00B")
+		(lib_id "Azimuth:MAX-M10S-00B")
 		(at 461.01 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -29370,7 +29370,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GNSS:MAX-M10S-00B"
+		(property "Footprint" "Azimuth:MAX-M10S-00B"
 			(at 461.01 71.12 0)
 			(hide yes)
 			(show_name no)
