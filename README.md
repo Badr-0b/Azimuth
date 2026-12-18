@@ -32,6 +32,8 @@ A handheld offline navigation device: a digital compass with GNSS, built around 
 - Via-in-pad under the LGA parts, so order the vias **epoxy filled and capped**
 - Display, encoder, three buttons and the LED on the front; everything else on the back
 
+<img src="docs/images/PCB_editor_view.png" alt="Routed board in the KiCad PCB editor" width="480" />
+
 ## Repository layout
 
 ```
