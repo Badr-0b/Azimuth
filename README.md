@@ -2,11 +2,11 @@
 
 A handheld offline navigation device: a digital compass with GNSS, built around an ESP32-S3. It works without a phone or a network connection. It uses a tilt-compensated heading from a magnetometer and IMU, a position from GNSS, and a low-power Sharp memory LCD. You control it with a rotary encoder and buttons.
 
-<img width="1149" height="854" alt="Azimuth" src="https://github.com/user-attachments/assets/85f2bc37-784b-41b3-8d16-1e1ddb25ad73" />
+![Azimuth 3D render](docs/images/Azimuth.png)
 
 | Top | Bottom |
 |---|---|
-| ![Top render](docs/images/render_top.png) | ![Bottom render](docs/images/render_bottom.png) |
+| ![Top render](docs/images/Top_Azimuth.png) | ![Bottom render](docs/images/Bottom_Azimuth.png) |
 
 ## Hardware
 
@@ -53,6 +53,7 @@ docs/
   NETCLASSES.md        net classes, routing rules and the reasoning behind them
   SCHEMATIC_REVIEW.md  connection review against the datasheets
   datasheets.md        links to the official datasheets
+  images/              3D renders of the board
 ```
 
 ## Opening the project
