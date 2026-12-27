@@ -299,4 +299,15 @@
 		(uuid "a8c1244f-dd9c-437a-b70f-df1ef4d465c1")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3dmodels/pec11r-4x15f-sxxxx.stp"
+		(offset
+			(xyz 0 0 5.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 180)
+		)
+	)
 )

@@ -1024,6 +1024,17 @@
 			(uuid "a8c1244f-dd9c-437a-b70f-df1ef4d465c1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib/3dmodels/pec11r-4x15f-sxxxx.stp"
+			(offset
+				(xyz 0 0 5.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 180)
+			)
+		)
 	)
 	(footprint "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 		(layer "F.Cu")
@@ -22121,7 +22132,7 @@
 			(uuid "7168c83c-f204-404f-83ac-bcde78caab2d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/RF_Module.3dshapes/ESP32-S2-MINI-1U.step"
+		(model "${KIPRJMOD}/lib/3dmodels/ESP32-S3-MINI-1U-N8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22129,7 +22140,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 0 0)
 			)
 		)
 	)

@@ -541,7 +541,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ESP32S3.kicad_pro",
+    "filename": "Azimuth.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -972,8 +972,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ESP32S3.kicad_sch",
-        "name": "Root",
+        "filename": "Azimuth.kicad_sch",
+        "name": "Azimuth",
         "uuid": "44019fba-214b-45bf-9a15-3ce2688e2cf2"
       }
     ],

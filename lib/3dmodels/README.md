@@ -15,5 +15,9 @@ These files were **not made for this project**. They come from the manufacturers
 | `MAX-M10S-00B.step` | u-blox MAX-M10S-00B (U7) | SnapEDA |
 | `c-1546551-2-b-3d.stp` | TE Connectivity 1546551-2 terminal block (J6) | TE Connectivity |
 | `fh12-10s-0_5sh_55_.stl` | Hirose FH12-10S-0.5SH(55) FPC connector (J3) | Hirose, via TraceParts |
+| `pec11r-4x15f-sxxxx.stp` | Bourns PEC11R-4215F-S0024 rotary encoder (U4) | Bourns |
+| `ESP32-S3-MINI-1U-N8.step` | Espressif ESP32-S3-MINI-1U-N8 module (U2) | Espressif SolidWorks model, downloaded as `ESP32-S3-MINI-1U-N8--3DModel-STEP-56544.STEP` |
 
-The rotary encoder (U4) and USB-C receptacle (J1) footprints have no 3D model.
+Both of these are exported Y-up, so their footprints turn them upright with `rotate (xyz -90 0 …)`. The encoder also gets a 180° turn, so its three-pin row lands on pads A/C/B, and a 5.5 mm lift to put its seating plane on the board. U2 uses KiCad's stock `RF_Module:ESP32-S2-MINI-1U` footprint, whose own model, `ESP32-S2-MINI-1U.step`, isn't shipped with KiCad 10. Only the board's copy of that footprint points here, so updating U2 from the library puts the missing path back.
+
+The USB-C receptacle (J1) footprint has no 3D model.
